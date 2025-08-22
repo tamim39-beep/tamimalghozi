@@ -1,4 +1,5 @@
 import Layout from "@/components/Layout";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -15,12 +16,12 @@ export default function Home() {
             tanpa TypeScript/Tailwind.
           </p>
           <div style={{ display: "flex", gap: 12 }}>
-            <a href="/about" className="btn">
+            <Link href="/about" className="btn">
               Explore School
-            </a>
-            <a href="/contact" className="btn btn-outline">
+            </Link>
+            <Link href="/contact" className="btn btn-outline">
               Contact
-            </a>
+            </Link>
           </div>
           <div className="kpi">
             <div className="pill">Akreditasi A</div>
